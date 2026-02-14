@@ -1,0 +1,27 @@
+# The Eye - Phase 1 Requirements
+# Real-Time Theft Detection System with YOLOv11, Streamlit, and WhatsApp
+
+# Core ML Framework
+ultralytics>=8.3.0  # YOLOv11 support
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer Vision (headless for Streamlit Cloud compatibility)
+opencv-python-headless>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+
+# Streamlit Framework
+streamlit>=1.28.0
+streamlit-webrtc>=0.44.0
+
+# WhatsApp Integration
+twilio>=8.10.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Optional but recommended
+matplotlib>=3.7.0
+pandas>=2.0.0
